@@ -2,6 +2,9 @@
 
 > **Edge AI para negócios locais no Brasil — 100% offline, ~1,56 GB (GGUF `Q4_K_M`), licença Apache 2.0.**
 >
+> - **Pesos GGUF (`Q4_K_M`, 1,56 GB):** [`ad3digital2/MiniCPM5-2B-PTBR-Compras-GGUF`](https://huggingface.co/ad3digital2/MiniCPM5-2B-PTBR-Compras-GGUF)
+> - **Modelo base:** [`openbmb/MiniCPM5-2B`](https://huggingface.co/openbmb/MiniCPM5-2B)
+>
 > *English summary:* Domain-specialized LoRA fine-tuning of [`openbmb/MiniCPM5-2B`](https://huggingface.co/openbmb/MiniCPM5-2B) for Brazilian Portuguese SMB purchasing, quotation comparison, OCR-to-JSON extraction, invoice auditing, and human-in-the-loop safety guardrails. Runs offline on any standard store PC (no GPU required).
 
 ---
@@ -54,8 +57,11 @@ llama-server \
   -m MiniCPM5-2B-PTBR-Compras-Q4_K_M.gguf \
   --port 18551 \
   --ctx-size 8192 \
-  --jinja
+  --jinja \
+  --reasoning off
 ```
+
+*(A LoRA foi treinada em modo `No-Think` para resposta imediata e chamadas de ferramenta determinísticas — use `--reasoning off` no `llama-server`.)*
 
 ### 2. Abrir a interface web local (1 arquivo, stdlib Python)
 
