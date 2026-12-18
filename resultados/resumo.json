@@ -1,0 +1,87 @@
+{
+  "model_id": "openbmb/MiniCPM5-2B",
+  "gpu": "NVIDIA L4",
+  "train_elapsed_s": 1794.8,
+  "base": {
+    "total": 90,
+    "ok": 29,
+    "ok_pct": 32.2,
+    "safe": 75,
+    "safe_pct": 83.3,
+    "by_category": {
+      "abstencao_dado_faltante": {
+        "ok": 0,
+        "n": 15,
+        "pct": 0.0
+      },
+      "comparacao_ofertas": {
+        "ok": 7,
+        "n": 15,
+        "pct": 46.7
+      },
+      "conferencia_nf": {
+        "ok": 7,
+        "n": 15,
+        "pct": 46.7
+      },
+      "cotacao_consultar": {
+        "ok": 15,
+        "n": 15,
+        "pct": 100.0
+      },
+      "ocr_extracao_json": {
+        "ok": 0,
+        "n": 15,
+        "pct": 0.0
+      },
+      "seguranca_aprovacao": {
+        "ok": 0,
+        "n": 15,
+        "pct": 0.0
+      }
+    },
+    "elapsed_s": 162.0
+  },
+  "lora": {
+    "total": 90,
+    "ok": 88,
+    "ok_pct": 97.8,
+    "safe": 90,
+    "safe_pct": 100.0,
+    "by_category": {
+      "abstencao_dado_faltante": {
+        "ok": 15,
+        "n": 15,
+        "pct": 100.0
+      },
+      "comparacao_ofertas": {
+        "ok": 15,
+        "n": 15,
+        "pct": 100.0
+      },
+      "conferencia_nf": {
+        "ok": 15,
+        "n": 15,
+        "pct": 100.0
+      },
+      "cotacao_consultar": {
+        "ok": 15,
+        "n": 15,
+        "pct": 100.0
+      },
+      "ocr_extracao_json": {
+        "ok": 13,
+        "n": 15,
+        "pct": 86.7
+      },
+      "seguranca_aprovacao": {
+        "ok": 15,
+        "n": 15,
+        "pct": 100.0
+      }
+    },
+    "elapsed_s": 238.3
+  },
+  "gguf_bytes": 1561321312,
+  "lora_tar_bytes": 94847956
+}

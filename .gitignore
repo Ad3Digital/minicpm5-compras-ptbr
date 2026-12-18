@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.gguf
+*.tar.gz
+.venv/
+lora_adapter/
